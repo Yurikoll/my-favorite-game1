@@ -1,0 +1,44 @@
+.title { font-family: 'Arial', sans-serif; font-size: 60px; color: #379955; /* насыщенный зелёный */ text-align: center; margin-top: 50px; text-shadow: 2px 2px 6px rgba(0,0,0,0.25); transition: all 0.3s ease; } .title:hover { color: #50b36d; /* чуть светлее при наведении */ transform: scale(1.05); } body { background-color: #b0e0cc; /* мятный, чуть темнее #c8f2e0 */ } { margin: 0; padding: 0; font-family: Arial, sans-serif; box-sizing: border-box; } body { background-color: #c8f2e0; .slider { display: flex; align-items: center; justify-content: center; gap: 15px; } .slider img { width: 400px; height: 250px; object-fit: cover; border-radius: 12px; } .slider button { background: #7fcfb2; border: none; font-size: 24px; padding: 10px 15px; border-radius: 50%; cursor: pointer; } .slider button:hover { background: #5fbfa0; } width: 100%; }
+body {
+    font-family: Arial, sans-serif;
+   
+    color: #e0f2f1;
+    text-align: center;
+}
+
+
+h1, h2 {
+    color: #7fffd4;
+}
+
+
+p {
+    background-color: #1e6f5c;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 650px;
+    margin: 15px auto;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+.slider img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+
+button {
+    background-color: #1abc9c;
+    border: none;
+    color: #043f3f;
+    font-size: 20px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #48c9b0;
+}
